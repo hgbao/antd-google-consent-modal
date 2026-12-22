@@ -34,7 +34,7 @@
   },
   "sideEffects": false,
   "engines": {
-    "node": ">=24"
+    "node": ">=26 <27"
   },
   "scripts": {
     "prepare": "husky",

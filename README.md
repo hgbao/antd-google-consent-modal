@@ -364,7 +364,7 @@ Use this library for Google Analytics and Google Ads consent mode only.
 
 ## Development
 
-Prerequisites: Node 24+.
+Prerequisites: Node 26.15.1.
 
 ```sh
 npm install    # also installs the husky git hooks
@@ -428,7 +428,7 @@ Publishing uses npm trusted publishing: npm trusts this repository's workflow th
 5. Create `.github/workflows/npm-publish.yml` with these properties:
    - Trigger: `push` on branch `release`.
    - Permissions: `contents: read` and `id-token: write` (trusted publishing and provenance need it).
-   - Runner `ubuntu-latest` (trusted publishing needs a GitHub-hosted runner): checkout, `actions/setup-node` with Node 24 (npm 11.5.1 or newer), `cache: npm` and `registry-url: https://registry.npmjs.org`.
+   - Runner `ubuntu-latest` (trusted publishing needs a GitHub-hosted runner): checkout, `actions/setup-node` with Node 26.15.1, `cache: npm` and `registry-url: https://registry.npmjs.org`.
    - Steps in order: `npm ci`, `npm run lint`, `npm test`, `npm run build`, `npm publish --provenance --access public`.
    - No `NODE_AUTH_TOKEN` and no npm secret.
 6. Create the `release` branch from `main` and push it: `git push origin main:release`.

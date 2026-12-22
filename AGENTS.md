@@ -4,7 +4,7 @@
 
 `antd-google-consent-modal`: a Google Consent Mode v2 banner built on antd, published to npm as a React component and a script-tag bundle.
 
-Stack: React 19 and antd 6 for development, peers `react`/`react-dom` `^18 || ^19` and `antd` `^5.21 || ^6`. TypeScript ~6.0, Rollup 4, npm, Node 24+, ESLint 10 (flat config), Prettier 3, Vitest.
+Stack: React 19 and antd 6 for development, peers `react`/`react-dom` `^18 || ^19` and `antd` `^5.21 || ^6`. TypeScript ~6.0, Rollup 4, npm, Node 26, ESLint 10 (flat config), Prettier 3, Vitest.
 
 ## Layout
 
